@@ -1,4 +1,6 @@
-# Hi 👋, I'm Ashar Ayub [![wakatime](https://wakatime.com/badge/user/27dd049c-f744-4622-9431-a2d4f4da96e1.svg)](https://wakatime.com/@27dd049c-f744-4622-9431-a2d4f4da96e1)
+# Hi 👋, I'm Ashar Ayub 
+
+[![wakatime](https://wakatime.com/badge/user/27dd049c-f744-4622-9431-a2d4f4da96e1.svg)](https://wakatime.com/@27dd049c-f744-4622-9431-a2d4f4da96e1)
 
 
 
@@ -52,6 +54,13 @@
 ### 📌 Architectural Highlights
 - **AI-Driven Clinical Systems:** Architected FastAPI microservices embedding LLMs directly into medical workflow applications for sub-second triage.
 - **Real-Time Telemetry & Media Streaming:** Deployed custom WebSocket servers with Coturn (STUN/TURN) backbones for low-latency P2P edge streaming.
+
+---
+
+### ⏱️ Weekly Development Breakdown
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
 
 ---
 
